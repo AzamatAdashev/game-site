@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Gravitas+One&family=Pixelify+Sans:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+header{
+    display: flex;
+    background-color: #0772A1;
+    justify-content: space-between;
+    border-radius: 10px;
+}
+body{
+    background-color: #269926;
+}
+.p2{
+    font-size: 24px;
+    margin-left: 30px;
+    font-weight: 700;
+    width: 700px;
+}
+img{
+    margin-right: 50px;
+}
+a{
+    font-size: 28px;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #FFD300;
+    font-family: "Pixelify Sans", sans-serif;
+}
+h2{
+    margin-left: 30px;
+    color: #FFD300;
+    font-family: "Gravitas One", serif;
+}
+h1{
+    color: #FFD300;
+    font-family: "Gravitas One", serif;
+    margin-left: 30px;
+}
+main{
+    margin-top: 100px;
+}
+.p1{
+    font-size: 24px;
+    margin-left: 30px;
+    font-weight: 700;
+}
+footer{
+    background-color: #0772A1;
+    border-radius: 10px;
+    display: grid;
+    grid-template-areas: 'feed submit';
+    grid-column: 500px 300px;
+}
+.submit{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.stick {
+    width: 80%;
+    height: 5px;
+    background: black;
+}
+.menu-small{
+    display: none;
+}
+.main1{
+    display: flex;
+    justify-content: space-between;
+}
+textarea{
+    border-radius: 10px;
+    background-color: #FFD300;
+    text-decoration: none;
+    border: solid;
+}
+.btn{
+    width: 100px;
+    height: 75px;
+    border-radius: 10px;
+    font-weight: 900;
+    border: solid;
+    margin-left: 10px;
+}
+p{
+  font-family: "Comfortaa", sans-serif;
+}
+canvas{
+    margin-bottom: 50px;
+    margin-left: 350px;
+}
+
+
+
+
+
+
+@media (max-width: 375px){
+    .head1, .a1{
+        display: none;
+    }
+    .menu-small {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        width: 100%;
+        padding: 0;
+        position: absolute;
+        transform: translateX(-100%);
+        z-index: 999;
+        margin-top: 40px;
+    }
+    .menu_small_icon {
+        position: absolute;
+        top: 1em;
+        left: 1em;
+        width: 50px;
+        height: 50px;
+        display: flex;
+        z-index: 1;
+        justify-content: space-around;
+        align-items: center;
+        flex-direction: column;
+        margin-bottom: 50px;
+    }
+    .main1{
+        display: block;
+    }
+    .p2, .p1{
+        width: 250px;
+        margin-left: 0;
+    }
+    img{
+        width: 275px;
+    }
+    h1, h2{
+        margin-left: 0;
+    }
+    h1{
+        font-size: 26px;
+    }
+}
